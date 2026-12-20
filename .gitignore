@@ -4,5 +4,4 @@ models/
 *.gguf
 __pycache__/
 data/processed/
-index/
 logs/
