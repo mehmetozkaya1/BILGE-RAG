@@ -1,0 +1,414 @@
+{
+  "kurum": {
+    "ad": "Örnek Kalkınma Ajansı",
+    "kisaltma": "ÖKA",
+    "tur": "Kalkınma ajansı (kurgusal)",
+    "personel_rejimi": "Ajans personeli 4857 sayılı İş Kanunu ve Ajans Personel Yönetmeliğine tabidir.",
+    "yonetim": [
+      "Kalkınma Kurulu",
+      "Yönetim Kurulu",
+      "Genel Sekreterlik"
+    ],
+    "en_ust_yonetici": "Genel Sekreter",
+    "adres": "Cumhuriyet Mahallesi, Kalkınma Caddesi No: 12, Örnek İli",
+    "santral": "0 (000) 000 10 00",
+    "eposta_alani": "ornekajans.example",
+    "calisma_saatleri": "08:00–17:00 (öğle arası 12:00–13:00)",
+    "personel_sayisi": 64,
+    "hizmet_binalari": [
+      "Merkez Hizmet Binası (A ve B Blok)",
+      "Yatırım Destek Ofisi – Örnek İlçe"
+    ]
+  },
+  "birimler": [
+    {
+      "kod": "GS",
+      "ad": "Genel Sekreterlik",
+      "dahili": "100",
+      "eposta": "genelsekreterlik@ornekajans.example"
+    },
+    {
+      "kod": "PPK",
+      "ad": "Planlama, Programlama ve Koordinasyon Birimi",
+      "dahili": "210",
+      "eposta": "ppk@ornekajans.example"
+    },
+    {
+      "kod": "PY",
+      "ad": "Program Yönetim Birimi",
+      "dahili": "220",
+      "eposta": "programyonetim@ornekajans.example"
+    },
+    {
+      "kod": "İD",
+      "ad": "İzleme ve Değerlendirme Birimi",
+      "dahili": "230",
+      "eposta": "izleme@ornekajans.example"
+    },
+    {
+      "kod": "YDT",
+      "ad": "Yatırım Destek ve Tanıtım Birimi",
+      "dahili": "240",
+      "eposta": "yatirim@ornekajans.example"
+    },
+    {
+      "kod": "İMİ",
+      "ad": "İdari ve Mali İşler Birimi",
+      "dahili": "250",
+      "eposta": "idarimali@ornekajans.example"
+    },
+    {
+      "kod": "İK",
+      "ad": "İnsan Kaynakları Birimi (İdari ve Mali İşler Birimine bağlı)",
+      "dahili": "255",
+      "eposta": "ik@ornekajans.example"
+    },
+    {
+      "kod": "BT",
+      "ad": "Bilgi Teknolojileri Sorumluluğu (İdari ve Mali İşler Birimine bağlı)",
+      "dahili": "260",
+      "eposta": "bt@ornekajans.example"
+    },
+    {
+      "kod": "SA",
+      "ad": "Satın Alma ve Taşınır Sorumluluğu (İdari ve Mali İşler Birimine bağlı)",
+      "dahili": "265",
+      "eposta": "satinalma@ornekajans.example"
+    },
+    {
+      "kod": "EA",
+      "ad": "Evrak ve Arşiv Sorumluluğu (İdari ve Mali İşler Birimine bağlı)",
+      "dahili": "270",
+      "eposta": "evrak@ornekajans.example"
+    },
+    {
+      "kod": "HM",
+      "ad": "Hukuk Müşavirliği",
+      "dahili": "280",
+      "eposta": "hukuk@ornekajans.example"
+    },
+    {
+      "kod": "İÇD",
+      "ad": "İç Denetçi",
+      "dahili": "290",
+      "eposta": "icdenetim@ornekajans.example"
+    },
+    {
+      "kod": "YDO",
+      "ad": "Yatırım Destek Ofisi – Örnek İlçe",
+      "dahili": "310",
+      "eposta": "ydo@ornekajans.example"
+    }
+  ],
+  "ozel_numaralar": {
+    "bt_destek": "260 (hafta içi 08:00–17:00)",
+    "bilgi_guvenligi_olay_hatti": "299 (7/24, mesai dışında santral üzerinden yönlendirilir)",
+    "kvkk_irtibat": "Hukuk Müşavirliği, dahili 281",
+    "guvenlik": "111",
+    "toplanti_salonlari": "Evrak ve Arşiv Sorumluluğu, dahili 272"
+  },
+  "sistemler": [
+    {
+      "ad": "İKYS",
+      "aciklama": "İnsan Kaynakları Yönetim Sistemi: izin, görevlendirme ve özlük işlemleri"
+    },
+    {
+      "ad": "e-Belge",
+      "aciklama": "Elektronik belge yönetim sistemi: resmî yazışma, evrak kaydı, e-imza"
+    },
+    {
+      "ad": "PYS",
+      "aciklama": "Proje Yönetim Sistemi: destek başvuruları, izleme ve raporlar"
+    },
+    {
+      "ad": "Rezervasyon Modülü",
+      "aciklama": "AjansNet üzerinde toplantı salonu rezervasyonu"
+    },
+    {
+      "ad": "AjansNet",
+      "aciklama": "Kurum içi portal"
+    }
+  ],
+  "formlar": [
+    {
+      "kod": "F.İK.02",
+      "ad": "İzin Talep Formu",
+      "belge": "ÖKA-YN-01"
+    },
+    {
+      "kod": "F.İK.04",
+      "ad": "Ücretsiz İzin Talep Dilekçesi",
+      "belge": "ÖKA-YN-01"
+    },
+    {
+      "kod": "F.İK.07",
+      "ad": "Uzaktan Çalışma Talep Formu",
+      "belge": "ÖKA-YN-02"
+    },
+    {
+      "kod": "F.İK.11",
+      "ad": "Görevlendirme Onay Formu",
+      "belge": "ÖKA-YN-03"
+    },
+    {
+      "kod": "F.MAL.05",
+      "ad": "Harcırah Avans Talep Formu",
+      "belge": "ÖKA-YN-03"
+    },
+    {
+      "kod": "F.MAL.06",
+      "ad": "Yolluk Beyannamesi",
+      "belge": "ÖKA-YN-03"
+    },
+    {
+      "kod": "F.PY.01",
+      "ad": "Destek Başvuru Formu",
+      "belge": "ÖKA-YN-04"
+    },
+    {
+      "kod": "F.İD.03",
+      "ad": "Ara Rapor Formu",
+      "belge": "ÖKA-YN-04"
+    },
+    {
+      "kod": "F.İD.04",
+      "ad": "Proje Değişiklik Talep Formu",
+      "belge": "ÖKA-YN-04"
+    },
+    {
+      "kod": "F.SA.01",
+      "ad": "İhtiyaç Talep Formu",
+      "belge": "ÖKA-YN-05"
+    },
+    {
+      "kod": "F.SA.03",
+      "ad": "Piyasa Fiyat Araştırma Tutanağı",
+      "belge": "ÖKA-YN-05"
+    },
+    {
+      "kod": "F.EA.09",
+      "ad": "Salon Kullanım ve Teslim Tutanağı",
+      "belge": "ÖKA-YN-06"
+    },
+    {
+      "kod": "F.İK.15",
+      "ad": "Staj Başvuru Formu",
+      "belge": "ÖKA-YN-07"
+    },
+    {
+      "kod": "F.İK.16",
+      "ad": "Stajyer Gizlilik Taahhütnamesi",
+      "belge": "ÖKA-YN-07"
+    },
+    {
+      "kod": "F.EA.02",
+      "ad": "Arşivden Dosya Ödünç Alma Formu",
+      "belge": "ÖKA-PR-01"
+    },
+    {
+      "kod": "F.BT.01",
+      "ad": "Bilgi Güvenliği Olay Bildirim Formu",
+      "belge": "ÖKA-PL-01"
+    },
+    {
+      "kod": "F.BT.03",
+      "ad": "Yazılım ve Yetki Talep Formu",
+      "belge": "ÖKA-PL-01"
+    }
+  ],
+  "belgeler": [
+    {
+      "no": "ÖKA-YN-01",
+      "ad": "İzin ve Mazeret Uygulama Esasları",
+      "rev": "Rev.2",
+      "yururluk": "06.01.2026",
+      "kurallar": {
+        "yillik_izin_sureleri": "4857 sayılı İş Kanunu md. 53'e göre: 1–5 yıl (5 dahil) 14 gün, 5–15 yıl arası 20 gün, 15 yıl ve üzeri 26 gün; 18 yaş altı ve 50 yaş üstüne en az 20 gün",
+        "yillik_izin_talebi": "İKYS üzerinden F.İK.02 ile en geç 7 iş günü önce; 3 iş gününe kadar olan izinler 2 iş günü önce",
+        "onay": "3 iş gününe kadar birim başkanı; daha uzun izinler birim başkanı uygun görüşüyle Genel Sekreter",
+        "izin_plani": "Her yıl 15 Şubat'a kadar birimler izin planını İK'ya iletir",
+        "yaz_donemi_siniri": "Haziran–Eylül arasında bir birimde aynı anda izinde olan personel birim personelinin yüzde otuzunu (%30) geçemez",
+        "mazeret_izinleri": "Evlenme 3 gün, eşin doğumu 5 gün, birinci derece yakının ölümü 3 gün (İş Kanunu ek md. 2); bu izinler ücretlidir",
+        "mazeret_belgesi": "İzin dönüşünden itibaren 3 iş günü içinde İKYS'ye yüklenir",
+        "saatlik_izin": "Yılda en fazla 16 saat, birim başkanı onayıyla, en az 1 saatlik dilimler halinde",
+        "ucretsiz_izin": "F.İK.04 ile en az 30 gün önce; Genel Sekreter onayı; bir defada en fazla 3 ay; ücretsiz izin süresince ücret ödenmez",
+        "rapor": "Sağlık raporu, raporun başladığı günü izleyen 2 iş günü içinde İK'ya bildirilir"
+      }
+    },
+    {
+      "no": "ÖKA-YN-02",
+      "ad": "Esnek ve Uzaktan Çalışma Esasları",
+      "rev": "Rev.2",
+      "yururluk": "01.03.2026",
+      "degisiklik": "Rev.1'de haftada en fazla iki gün olan uzaktan çalışma, Rev.2 ile haftada en fazla bir güne indirildi. Rev.1 kapsamında verilen onaylar 31.03.2026 tarihine kadar geçerlidir.",
+      "kurallar": {
+        "kapsam": "Ajansta en az bir yıl çalışmış personel; deneme süresindeki personel yararlanamaz",
+        "haftalik_uzaktan_gun": "Haftada en fazla bir gün (Rev.1: iki gün)",
+        "ayni_gun_orani": "Bir birimde aynı gün uzaktan çalışan personel birim personelinin yüzde yirmi beşini (%25) geçemez; küsurat yukarı yuvarlanır",
+        "basvuru": "F.İK.07 ile İKYS üzerinden, birim başkanı onayı; onay altı ay geçerlidir",
+        "iptal": "Birim başkanı en az iki iş günü önce bildirerek iptal edebilir",
+        "kapsam_disi_gorevler": "Santral, güvenlik, evrak kabul ve Yatırım Destek Ofisi ön büro görevlileri",
+        "cekirdek_saatler": "10:00–15:00; bu saatlerde ofiste çalışan personel görev başında, uzaktan çalışan personel çevrim içi ve telefonla ulaşılabilir olmak zorundadır",
+        "esnek_baslama": "İşe başlama 07:30–10:00 arasında; günlük 9 saat (öğle arası dahil) tamamlanır",
+        "esnek_bildirim": "Esnek saat tercihi her takvim çeyreği başında bildirilir ve çeyrek boyunca değiştirilemez",
+        "disiplin": "Disiplin cezası alan personel cezanın kesinleştiği tarihten itibaren altı ay uzaktan çalışamaz",
+        "guvenlik": "Uzaktan çalışmada yalnızca Ajansın zimmetlediği bilgisayar ve AjansVPN kullanılır"
+      }
+    },
+    {
+      "no": "ÖKA-YN-03",
+      "ad": "Görevlendirme ve Harcırah Uygulama Esasları",
+      "rev": "Rev.3",
+      "yururluk": "15.06.2026",
+      "degisiklik": "Rev.2'de 7 iş günü olan yolluk beyannamesi teslim süresi, Rev.3 ile 12 iş gününe uzatıldı.",
+      "kurallar": {
+        "onay": "Yurt içi görevlendirme F.İK.11 ile en az 5 iş günü önce birim başkanı teklifi ve Genel Sekreter onayıyla",
+        "yurt_disi": "Yurt dışı görevlendirme talebi görev başlangıcından en az 20 gün önce Genel Sekreter onayına sunulur; görevlendirmeyi Yönetim Kurulu Başkanı onaylar",
+        "avans": "Beş günü aşan görevlerde F.MAL.05 ile avans talep edilebilir; talep görevden en az 4 iş günü önce yapılır",
+        "avans_kapatma": "Avans, görev bitiminden itibaren 10 gün içinde kapatılır",
+        "yolluk_beyannamesi": "F.MAL.06, görev bitiminden itibaren en geç 12 iş günü içinde e-Belge ile İdari ve Mali İşler Birimine (Rev.2: 7 iş günü)",
+        "odeme": "Eksiksiz beyannameler 10 iş günü içinde ödenir",
+        "ulasim": "Uçak bileti mümkünse en az 10 gün önce, ekonomi sınıfı; 500 km'nin altındaki yerlerde otobüs veya tren esastır",
+        "konaklama": "Konaklama faturası Ajans adına düzenlenir; şahıs adına fatura kabul edilmez",
+        "gunluk_tutari": "Gündelik tutarları Ajans Personel Yönetmeliğine göre her yıl Yönetim Kurulu kararıyla belirlenir"
+      }
+    },
+    {
+      "no": "ÖKA-YN-04",
+      "ad": "Proje Destek Başvuru ve İzleme Esasları",
+      "rev": "Rev.1",
+      "yururluk": "02.02.2026",
+      "kurallar": {
+        "basvuru": "Destek başvuruları ilan edilen son başvuru tarihine kadar PYS üzerinden F.PY.01 ile; basılı belgeler son tarihten itibaren 5 iş günü içinde Ajansa teslim edilir",
+        "on_inceleme": "Ön inceleme son başvuru tarihinden itibaren 15 iş günü içinde tamamlanır; eksik belge için 5 iş günü süre verilir",
+        "esfinansman": "Kâr amacı güdenler için en az %50, kâr amacı gütmeyenler için en az %25 eş finansman",
+        "sozlesme": "Desteklenen başvuru sahibi, ilan tarihinden itibaren 10 iş günü içinde sözleşme imzalar; imzalamayanın hakkı düşer",
+        "izleme_ziyareti": "En az altı ayda bir yerinde izleme ziyareti; ilk ziyaret sözleşmeden sonraki ilk üç ay içinde",
+        "ara_rapor": "F.İD.03 ile her altı aylık dönem sonundan itibaren 15 gün içinde",
+        "degisiklik": "F.İD.04 ile proje bitiş tarihinden en az 30 gün önce; bütçe kalemleri arası %10'u aşmayan aktarımlar İzleme ve Değerlendirme Birimi onayıyla",
+        "nihai_rapor": "Proje bitişinden itibaren 30 gün içinde",
+        "cikar_catismasi": "Değerlendirmede görev alan personel, başvuru sahibiyle çıkar ilişkisi varsa yazılı olarak bildirir ve değerlendirmeden çekilir"
+      }
+    },
+    {
+      "no": "ÖKA-YN-05",
+      "ad": "Satın Alma ve Doğrudan Temin İç Esasları",
+      "rev": "Rev.1",
+      "yururluk": "10.04.2026",
+      "kurallar": {
+        "dayanak": "Ajans satın almaları kendi satın alma ve ihale esaslarına göre yapılır; bu belge 4734 sayılı Kanunun doğrudan temin mantığını örnek alan iç uygulamayı düzenler",
+        "talep": "Birimler ihtiyacı F.SA.01 ile e-Belge üzerinden bildirir",
+        "fiyat_arastirmasi": "En az üç tedarikçiden teklif alınır ve F.SA.03 ile tutanağa bağlanır; tek tedarikçi varsa gerekçe yazılır",
+        "onay_esikleri": "50.000 TL'ye kadar İdari ve Mali İşler Birimi başkanı; 50.000 TL üzeri Genel Sekreter onayı",
+        "muayene_kabul": "Teslimden itibaren en geç 5 iş günü içinde en az üç kişilik muayene ve kabul komisyonu",
+        "odeme": "Kabulü izleyen 15 gün içinde ödeme",
+        "bolme_yasagi": "Aynı nitelikteki ihtiyaçlar onay eşiklerinin altında kalmak amacıyla bölünemez",
+        "tasinir": "Teslim alınan demirbaşlar 3 iş günü içinde taşınır kaydına alınır ve zimmetlenir"
+      }
+    },
+    {
+      "no": "ÖKA-YN-06",
+      "ad": "Toplantı Salonu ve Etkinlik Alanı Kullanım Esasları",
+      "rev": "Rev.1",
+      "yururluk": "01.09.2025",
+      "kurallar": {
+        "salonlar": "Kalkınma Salonu (A Blok zemin, 80 kişi), Toros Toplantı Odası (B Blok 2. kat, 16 kişi), Kuzey Toplantı Odası (B Blok 3. kat, 10 kişi)",
+        "rezervasyon": "AjansNet Rezervasyon Modülü üzerinden en geç 2 iş günü önce; en erken 45 gün öncesinden",
+        "kalkinma_salonu": "Kalkınma Salonu için Genel Sekreterlik onayı gerekir; dış katılımlı etkinliklerde en az 10 iş günü önce başvurulur",
+        "iptal": "Rezervasyon en geç 24 saat önce iptal edilir; üst üste iki kez bildirmeden kullanılmayan rezervasyon sahibi 30 gün rezervasyon yapamaz",
+        "kullanim_saatleri": "Hafta içi 08:00–19:00; mesai dışı kullanım Genel Sekreterlik onayıyla",
+        "teslim": "Kullanım sonunda F.EA.09 tutanağı doldurulur; teknik arıza BT'ye (dahili 260) bildirilir",
+        "ikram": "İkram talepleri en az 3 iş günü önce İdari ve Mali İşler Birimine bildirilir"
+      }
+    },
+    {
+      "no": "ÖKA-YN-07",
+      "ad": "Stajyer ve Gönüllü Kabul Esasları",
+      "rev": "Rev.1",
+      "yururluk": "15.01.2026",
+      "kurallar": {
+        "kontenjan": "Ajans her yıl en fazla 12 stajyer kabul eder",
+        "basvuru_donemi": "Yaz dönemi stajları için başvurular 1–31 Mart arasında F.İK.15 ile",
+        "sure": "Staj süresi 20 ile 60 iş günü arasındadır",
+        "sigorta": "Zorunlu stajlarda sigorta primi öğrencinin okulunca, gönüllü stajlarda Ajansça ödenir",
+        "devam": "Mazeretsiz üç gün devamsızlık yapan stajyerin stajı sona erdirilir",
+        "gizlilik": "Stajyerler staja başlamadan F.İK.16 Gizlilik Taahhütnamesini imzalar; PYS ve İKYS'ye erişim verilmez",
+        "danisman": "Her stajyere birim başkanınca bir danışman personel atanır",
+        "belge": "Staj sonunda danışman değerlendirmesiyle staj belgesi 10 iş günü içinde verilir"
+      }
+    },
+    {
+      "no": "ÖKA-PR-01",
+      "ad": "Evrak, Arşiv ve Kayıt Prosedürü",
+      "rev": "Rev.2",
+      "yururluk": "20.05.2026",
+      "kurallar": {
+        "evrak_kabul": "Evrak kabul hafta içi 08:00–16:30; gelen evrak aynı gün e-Belge'ye kaydedilir ve en geç ertesi iş günü havale edilir",
+        "cevap_sureleri": "Süre verilmemişse Ajans içi yazılara 3 iş günü, diğer kurum ve kuruluşlara 7 iş günü; bilgi edinme başvuruları 4982 sayılı Kanundaki sürelere göre",
+        "dosya_boyutu": "e-Belge'ye eklenecek dosyaların toplam boyutu 25 MB'ı geçemez",
+        "gizli_evrak": "Gizli dereceli evrak e-Belge'ye taranmaz; kapalı zarfla Evrak ve Arşiv Sorumluluğuna elden teslim edilir",
+        "paraf": "Genel Sekreter imzalı yazılar: hazırlayan uzman → birim başkanı parafı → Genel Sekreter imzası",
+        "birim_arsivi": "İşlemi biten dosyalar birim arşivinde 3 yıl saklanır, sonra Ajans arşivine devredilir",
+        "odunc": "Ajans arşivinden F.EA.02 ile dosya en fazla 10 gün ödünç alınır; bir defaya mahsus 5 gün uzatılabilir"
+      }
+    },
+    {
+      "no": "ÖKA-PL-01",
+      "ad": "Bilgi Güvenliği ve Kişisel Verilerin Korunması Politikası",
+      "rev": "Rev.2",
+      "yururluk": "01.08.2026",
+      "degisiklik": "Rev.1'de 60 gün olan parola değiştirme süresi, Rev.2 ile 90 güne çıkarıldı.",
+      "kurallar": {
+        "parola": "En az 14 karakter; büyük harf, küçük harf, rakam ve özel karakter; 90 günde bir değiştirilir (Rev.1: 60 gün); son 8 parola tekrar kullanılamaz",
+        "hesap_kilidi": "Art arda 3 hatalı denemede hesap 30 dakika kilitlenir; erken açma için BT'ye (dahili 260) başvurulur",
+        "ekran_kilidi": "10 dakika hareketsizlikte ekran kilitlenir; masadan ayrılırken Windows+L ile kilitlenmesi zorunludur",
+        "yazilim": "Yazılım kurulumu yalnızca BT tarafından F.BT.03 ile yapılır",
+        "tasinabilir_bellek": "Kişisel USB bellek kullanılamaz; BT'den şifreli Ajans belleği talep edilir",
+        "olay_bildirimi": "Bilgi güvenliği olayları fark edildikten sonra en geç 30 dakika içinde olay hattına (dahili 299) bildirilir; 1 iş günü içinde F.BT.01 doldurulur",
+        "kisisel_veri_ihlali": "Kişisel veri ihlali şüphesi derhal KVKK irtibat kişisine (dahili 281) bildirilir; Kurula bildirim değerlendirmesini Hukuk Müşavirliği yapar",
+        "misafir_ag": "Kişisel cihazlar yalnızca ÖKA-Konuk kablosuz ağına bağlanabilir",
+        "temiz_masa": "Mesai bitiminde kişisel veri içeren belgeler kilitli dolaba kaldırılır"
+      }
+    },
+    {
+      "no": "ÖKA-GN-01",
+      "ad": "Teşkilat ve İletişim Rehberi",
+      "rev": "Rev.4",
+      "yururluk": "05.01.2026",
+      "kurallar": {
+        "icerik": "Kurum bilgileri, teşkilat yapısı, birimlerin dahili numaraları ve e-posta adresleri, özel numaralar, bilgi sistemleri, form listesi ve acil durum bilgileri",
+        "acil_durum": "Acil durumda toplanma alanı A Blok önündeki Kalkınma Meydanı; acil durum sorumlusu İdari ve Mali İşler Birimi başkanıdır; ilk yardım dolabı her katın asansör önündedir",
+        "calisma_saatleri": "Hafta içi 08:00–17:00, öğle arası 12:00–13:00",
+        "birim_listesi": "Tüm birimler dahili numaraları ve e-posta adresleriyle bir tabloda listelenir",
+        "ozel_numaralar": "BT destek, bilgi güvenliği olay hattı, KVKK irtibat, güvenlik ve toplantı salonları numaraları ayrı bir listede verilir",
+        "form_listesi": "Kurum içi formların tamamı kod, ad ve ilgili belge numarasıyla bir tabloda listelenir"
+      }
+    },
+    {
+      "no": "ÖKA-SSS-01",
+      "ad": "Sıkça Sorulan Sorular",
+      "rev": "Rev.3",
+      "yururluk": "01.10.2026",
+      "kurallar": {
+        "icerik": "Diğer belgelerdeki en sık sorulan konular için 18–20 soru-cevap; her cevabın sonunda ilgili belge ve madde atfı",
+        "revizyon_vurgusu": "Uzaktan çalışmanın Rev.2 ile haftada bir güne inmesi ve yolluk beyannamesi süresinin 12 iş gününe uzaması ayrıca açıklanır"
+      }
+    }
+  ],
+  "dislanan_konular": [
+    "otopark",
+    "emzirme odası",
+    "personel kartı",
+    "maaş promosyonu",
+    "yangın tatbikatı tarihi",
+    "bayram ikramiyesi",
+    "cep telefonu fatura limiti",
+    "kütüphane",
+    "sigara içme alanı",
+    "misafirhane",
+    "yemekhane",
+    "servis",
+    "spor salonu",
+    "fotokopi kartı"
+  ]
+}
