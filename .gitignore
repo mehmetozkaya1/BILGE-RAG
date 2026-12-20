@@ -3,5 +3,6 @@ venv/
 models/
 *.gguf
 __pycache__/
+/index/
 data/processed/
 logs/
