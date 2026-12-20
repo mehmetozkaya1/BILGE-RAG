@@ -9,8 +9,9 @@ Bu klasör, RAG sisteminin bilgi kaynağı olan belgeleri içerir. Belgeler iki 
 ```
 data/
 ├── README.md        (bu dosya; indekslenmez)
-├── mevzuat/         Katman 1: gerçek, kamuya açık mevzuat (mevzuat.gov.tr'den indirilecek)
-└── ic_belgeler/     Katman 2: kurgusal kurum içi belgeler (Markdown)
+├── mevzuat/         Katman 1: gerçek, kamuya açık mevzuat (mevzuat.gov.tr'den indirildi)
+├── ic_belgeler/     Katman 2: kurgusal kurum içi belgeler (Markdown)
+└── eval/            dondurulmuş test seti (indekslenmez, eğitimde kullanılmaz)
 ```
 
 ## Katman 1 – Mevzuat (`data/mevzuat/`)
@@ -25,7 +26,7 @@ Kaynak: https://www.mevzuat.gov.tr (resmî kaynak). Yayımlanmış kanun, yönet
 | `hastalik_raporlari_ve_refakat_izni_yonetmeligi.pdf` | Devlet Memurlarına Verilecek Hastalık Raporları ile Hastalık ve Refakat İzninin Kullanımına İlişkin Usul ve Esaslar Hakkında Yönetmelik | 5 | 14 |
 | `6245_harcirah_kanunu.pdf` | 6245 sayılı Harcırah Kanunu | 34 | 66 |
 | `resmi_yazisma_yonetmeligi.pdf` | Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik | 18 | 39 |
-| `etik_davranis_ilkeleri_yonetmeligi.pdf` | ⚠️ **Yanlış belge indirildi, yenilenmeli.** Dosyadaki: *Denetim Görevlilerinin Uyacakları Meslekî Etik Davranış İlkeleri Hakkında Yönetmelik*. Olması gereken: *Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik* (RG 13/4/2005, 25785) | 2 | 13 |
+| `etik_davranis_ilkeleri_yonetmeligi.pdf` | Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik (RG 13/4/2005, 25785) | 6 | 42 |
 | `4982_bilgi_edinme_hakki_kanunu.pdf` | 4982 sayılı Bilgi Edinme Hakkı Kanunu | 8 | 33 |
 | `3071_dilekce_hakki_kanunu.pdf` | 3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun | 3 | 11 |
 | `6698_kvkk.pdf` | 6698 sayılı Kişisel Verilerin Korunması Kanunu | 21 | 33 |
