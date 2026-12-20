@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ÖKK Personel ve İdari İşler Asistanı</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="bant">
+    <div class="kurum">
+      <span class="amblem" aria-hidden="true">ÖKK</span>
+      <span class="kurum-adi">Örnek Kamu Kurumu</span>
+      <span class="birim">Personel ve İdari İşler Asistanı</span>
+    </div>
+    <p class="durum" id="durum" data-durum="bekliyor">Model durumu kontrol ediliyor</p>
+  </header>
+
+  <div class="duzen">
+    <nav class="ray" aria-label="Sık sorulanlar ve belge kapsamı">
+      <h2>Sık sorulanlar</h2>
+      <div id="konular"></div>
+
+      <h2>Belge kapsamı</h2>
+      <details class="kapsam">
+        <summary id="kapsam-mevzuat">Mevzuat</summary>
+        <ul id="liste-mevzuat"></ul>
+      </details>
+      <details class="kapsam">
+        <summary id="kapsam-ic">İç belgeler</summary>
+        <ul id="liste-ic"></ul>
+      </details>
+    </nav>
+
+    <main class="masa">
+      <div class="yapraklar" id="yapraklar" aria-live="polite">
+        <article class="yaprak tanitim">
+          <dl class="ust-bilgi">
+            <dt>Konu</dt><dd>Bu asistan neye cevap verir</dd>
+          </dl>
+          <div class="metin">
+            <p>İzin, görevlendirme, bilişim ve evrak işlerine dair sorularınızı kurumun iç belgelerine ve ilgili
+              mevzuata dayanarak cevaplar. Her cevabın altında dayandığı maddeler <em>İlgi</em> olarak yazılır;
+              dayanak belgeler panelinde madde metnini açıp kontrol edebilirsiniz. <em>Güven</em> satırı,
+              cevabın atıf verdiği maddeden ne kadar doğrulanabildiğini 100 üzerinden gösterir.</p>
+            <p>Cevaplar bu bilgisayardaki modelle üretilir, sorularınız kurum dışına çıkmaz. Cevaplar yardımcı
+              niteliktedir: işlem yapmadan önce ilgili hükmü okuyun.</p>
+          </div>
+        </article>
+      </div>
+
+      <form class="yazi-alani" id="form">
+        <fieldset class="mod">
+          <legend class="gizli">Cevap kaynağı</legend>
+          <label><input type="radio" name="mod" value="rag" checked> Belgelere dayalı</label>
+          <label><input type="radio" name="mod" value="belgesiz"> Belgesiz (karşılaştırma)</label>
+        </fieldset>
+        <div class="giris">
+          <label for="soru" class="gizli">Sorunuz</label>
+          <textarea id="soru" rows="1" placeholder="Sorunuzu yazın, Enter ile gönderin" required></textarea>
+          <button type="submit" id="gonder">Sor</button>
+        </div>
+      </form>
+    </main>
+
+    <aside class="dayanak" aria-labelledby="dayanak-baslik">
+      <h2 id="dayanak-baslik">Dayanak belgeler</h2>
+      <p class="aciklama" id="dayanak-aciklama">Bir soru sorduğunuzda cevabın dayandığı maddeler burada listelenir.</p>
+      <div id="guven"></div>
+      <div id="alinti"></div>
+      <ol class="kaynaklar" id="kaynaklar"></ol>
+    </aside>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
