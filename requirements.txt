@@ -1,0 +1,16 @@
+# llama.cpp (b13544, CUDA) pip ile değil, ayrıca kurulur: C:\Tools\llama.cpp
+--extra-index-url https://download.pytorch.org/whl/cu126
+torch==2.14.1+cu126
+transformers==5.20.2
+sentence-transformers==6.3.0
+huggingface-hub==2.8.0
+numpy==1.26.4
+chromadb==1.5.9
+rank-bm25==0.2.2
+PyMuPDF==1.25.4
+python-dotenv==1.0.0
+requests==2.32.3
+fastapi==0.139.0
+starlette==1.7.0
+uvicorn==0.46.0
+pydantic==2.14.4
