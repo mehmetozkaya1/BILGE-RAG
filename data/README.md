@@ -11,7 +11,8 @@ data/
 ├── README.md        (bu dosya; indekslenmez)
 ├── mevzuat/         Katman 1: gerçek, kamuya açık mevzuat (mevzuat.gov.tr'den indirildi)
 ├── ic_belgeler/     Katman 2: kurgusal kurum içi belgeler (Markdown)
-└── eval/            dondurulmuş test seti (indekslenmez, eğitimde kullanılmaz)
+├── eval/            dondurulmuş test seti (indekslenmez, eğitimde kullanılmaz)
+└── egitim/          ince ayar denemesinin verisi (RAG indeksine girmez)
 ```
 
 ## Katman 1 – Mevzuat (`data/mevzuat/`)
@@ -68,3 +69,24 @@ Kaynak: https://www.mevzuat.gov.tr (resmî kaynak). Yayımlanmış kanun, yönet
 - **Benzer ama farklı süreler:** "24 saat", "bir saat", "iki iş günü", "beş iş günü" gibi birbirine karıştırılabilecek süreler farklı belgelerde farklı işlemler için tanımlanmıştır.
 - **Mevzuata atıf:** İç belgeler bazı konularda (izin süreleri, harcırah tutarları, bilgi edinme süreleri) Katman 1'deki mevzuata yönlendirir; bu da iki katmanın birlikte kullanılmasını gerektirir.
 - **Cevabı olmayan sorular:** Belgelerde yer almayan konular (örneğin spor salonu, otopark ücreti, fazla mesai ücreti) modelin "belgelerde bulunamadı" demeyi öğrenip öğrenmediğini sınamak için kullanılabilir.
+
+## Eğitim Verisi (`data/egitim/`)
+
+Yayınlanmayan QLoRA ince ayar denemesinin verisidir; sonuçlar için ana [README](../README.md#ince-ayar-denemesi-yayınlanmadı) dosyasına bakın. Bu klasör RAG indeksine girmez.
+
+| Dosya | İçerik |
+|---|---|
+| `oka_bilgi_karti.json` | İkinci kurgusal kurum "Örnek Kalkınma Ajansı (ÖKA)" için olgu kartı: birimler, dahili numaralar, sistemler, form kodları, belge kuralları. |
+| `oka_belgeler/` | Bilgi kartından üretilmiş 10 kurgusal ÖKA iç belgesi (yönerge, prosedür, politika, rehber). |
+| `sft/train.jsonl`, `sft/val.jsonl` | ChatML biçiminde 466 eğitim ve 31 doğrulama örneği (`messages`: system, user, assistant). |
+| `sft/tam_kayitlar.jsonl` | Üretimin bütün denemeleri: soru, bağlam parçaları, öğretmen çıktısı, elenme gerekçesi (`sorunlar`, `dogrulama`). |
+
+- **Üretim:** ÖKA belgeleri ve soru-cevaplar yerel Qwen3.5-9B (Apache 2.0) ile üretildi. Bağlamlar, gerçek arama hattıyla (hibrit arama, ilk 6) kuruldu.
+- **Ret örnekleri:** Doğru maddenin bütün parçaları bağlamdan çıkarılarak hazırlandı.
+- **Süzgeçler:**
+  - alıntı atıf verilen kaynakta birebir geçmeli,
+  - cevaptaki sayılar kaynakta (veya soruda) bulunmalı,
+  - atıf cevabın sonunda olmalı,
+  - öğretmen model cevabı kaynakla bir kez daha karşılaştırır.
+- **Sızıntı önlemi:** Test setinin altın maddeleri ve ÖKK iç belgeleri eğitim korpusundan tamamen çıkarıldı. Test sorularına anlamca çok yakın (kosinüs ≥ 0,90) soru bulunmadı.
+- **Dağılım:** Eğitim setinde 227 resmî, 171 günlük dil, 68 ret örneği var.
