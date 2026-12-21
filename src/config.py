@@ -1,3 +1,4 @@
+import os
 from pathlib import Path
 from dotenv import load_dotenv
 
@@ -16,6 +17,8 @@ COLLECTION = "okk_belgeler"
 LLM_SERVER_URL = "http://127.0.0.1:8080"
 
 LLM_CTX = 6144
+# Arama modeli işlemcide çalışırken kullanacağı çekirdek sayısı (laptop ısısı için düşük tutuldu)
+CPU_THREADS = int(os.getenv("BILGE_CPU_THREADS", "2"))
 LOG_DIR = ROOT / "logs"
 
 MEVZUAT_ADLARI = {

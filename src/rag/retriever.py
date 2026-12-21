@@ -14,6 +14,9 @@ RRF_K = 60
 
 class Retriever:
     def __init__(self, device: str = "cpu"):
+        if device == "cpu":
+            # Sorgu gömme küçük bir iş; sınırsız bırakılınca torch tüm çekirdekleri meşgul edip işlemciyi ısıtıyor
+            torch.set_num_threads(config.CPU_THREADS)
         self.model = SentenceTransformer(config.EMBED_HF_ID, revision=config.EMBED_REVISION, device=device, trust_remote_code=True, model_kwargs={"dtype": torch.bfloat16})
         self.koleksiyon = chromadb.PersistentClient(path=str(config.CHROMA_DIR)).get_collection(config.COLLECTION)
         with open(config.BM25_PATH, "rb") as f:

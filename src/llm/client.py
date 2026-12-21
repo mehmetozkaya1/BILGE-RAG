@@ -27,6 +27,10 @@ def build_payload(prompt: str, max_tokens: int, temperature: float, stop: list[s
         "n_predict": max_tokens,
         "temperature": temperature,
         "top_p": 0.9,
+        # Bilge'nin generation_config'indeki repetition_penalty 1.1 GGUF'a taşınır ve sunucuda varsayılan olur.
+        # RAG'de kaynaktan birebir alıntı istenir; tekrar cezası alıntıyı bozar (kodlar, sayılar ve adlar değişir).
+        # Test setinde cezalı 33/90, cezasız 60/90 doğru.
+        "repeat_penalty": 1.0,
         "stop": stop,
         "stream": stream,
         "cache_prompt": True,
