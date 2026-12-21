@@ -55,6 +55,13 @@ python C:\Tools\llama.cpp\convert_hf_to_gguf.py <indirilen_model_klasoru> --outt
 C:\Tools\llama.cpp\bin\llama-quantize.exe models\Bilge-9B-base-bf16.gguf models\Bilge-9B-base-Q4_K_M.gguf Q4_K_M
 ```
 
+Ardından GGUF'a taşınan tekrar cezasını model dosyasında kapatın (gerekçe için [Önemli bulgu](#önemli-bulgu-tekrar-cezası-alıntıyı-bozuyor) bölümüne bakın):
+
+```cmd
+set PYTHONPATH=C:\Tools\llama.cpp\gguf-py
+python C:\Tools\llama.cpp\gguf-py\gguf\scripts\gguf_set_metadata.py models\Bilge-9B-base-Q4_K_M.gguf general.sampling.penalty_repeat 1.0 --force
+```
+
 ### 2. Belgeleri işleme ve indeksi kurma
 
 Sırasıyla mevzuat ayrıştırma, iç belge ayrıştırma, parçalama ve indeksleme çalıştırılır. Ardından arama kontrolü yapılır:
@@ -176,6 +183,12 @@ RAG'de model kaynaktaki cümleyi birebir kopyalamalıdır. Tekrar cezası ise is
 - `Alıntı:` etiketindeki iki nokta bile kaybolur.
 
 Model doğru tokena ~%100 olasılık verdiği halde ceza bu tokenı eler. İstekte `repeat_penalty: 1.0` gönderilince test setindeki doğru cevap sayısı **33/90'dan 60/90'a** çıktı; başka hiçbir şey değişmedi. Bilge'yi llama.cpp ile RAG'de kullanacak herkes için bu ayarın açıkça kapatılmasını öneririm.
+
+Bu projede ceza iki yerden kapatılır:
+- **İstemci:** `src/llm/client.py` her istekte `repeat_penalty: 1.0` gönderir.
+- **Model dosyası:** GGUF'taki `general.sampling.penalty_repeat` değeri 1.0 yapılır (kurulum adımı 1). Böylece llama-server'ın kendi web arayüzü gibi başka istemciler de cezasız çalışır.
+
+Not: `llama-server --repeat-penalty 1.0` ve `--override-kv` bu sürümde GGUF'taki örnekleme varsayılanını ezmiyor. Sunucunun gerçekte hangi değeri kullandığı `/props` uç noktasından kontrol edilebilir.
 
 ### İnce ayar denemesi (yayınlanmadı)
 
